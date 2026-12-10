@@ -129,13 +129,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThiefAgent
   graph: {fileID: 0}
   player: {fileID: 0}
+  playerWeapon: {fileID: 0}
   doorPenalty: 2
   hunterSpawnDiscount: 0.5
   hunterSpawnPrefix: HunterSpawn
   playerDistanceWeight: 0.5
   needWeight: 0.3
   thiefDistanceWeight: 0.2
+  comfortableAmmo: 46
   dropPointName: DropPoint
+  stashDistanceFalloff: 15
+  avoidLastStash: 1
+  stashPlayerAvoidance: 0.5
   arriveDistance: 0.3
   doorOpenWait: 1
   standClearance: 0.4
@@ -191,8 +196,6 @@ MonoBehaviour:
   animator: {fileID: 2923432571471880243}
   runAuthoredSpeed: 6.43
   minGrabSeconds: 0.8
-  vanishFadeDelay: 2.2
-  vanishFadeDuration: 0.8
   doorTurnDuration: 0.15
   flinchTurnDuration: 0.15
   flinchCooldown: 0.6
@@ -212,7 +215,7 @@ MonoBehaviour:
   dropPunchSeconds: 0.2
   grabPickupDelay: 0.38
   pickupInterpolateSeconds: 0.12
-  depositDelay: 0.85
+  depositDelay: 1.55
   depositDropSeconds: 0.2
 --- !u!114 &5470303165331039183
 MonoBehaviour:
